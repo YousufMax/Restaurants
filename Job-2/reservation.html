@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation | DESI DESH Bangla Food</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <div class="bg-slate-900 text-slate-300 text-xs md:text-sm py-2">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-2 sm:gap-0">
+            <div class="flex space-x-6 justify-center font-medium">
+                <span>contact@bistro.com</span>
+                <span> +8801623363623</span>
+            </div>
+            <div class="flex space-x-4 justify-center font-medium">
+                <a href="reservation.html" class="text-orange-500 transition">Reservation</a>
+                <span class="text-slate-600">|</span>
+                <a href="login.html" class="hover:text-orange-500 transition">Login</a>
+                <span class="text-slate-600">|</span>
+                <a href="signup.html" class="hover:text-orange-500 transition">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <h1 class="text-3xl font-black text-orange-600 tracking-tighter">DESI DESI Bangla Food<span class="text-slate-900">.</span></h1>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Home</a>
+                    <a href="menu.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Menu</a>
+                    <a href="reservation.html" class="text-slate-900 hover:text-orange-600 font-bold transition">Reservation</a>
+                    <a href="about.html" class="text-slate-600 hover:text-orange-600 font-bold transition">About Us</a>
+                    <a href="contact.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Contact</a>
+                    <div class="ml-4 flex space-x-3">
+                        <a href="login.html" class="border-2 border-orange-600 text-orange-600 px-5 py-2.5 rounded-lg font-bold hover:bg-orange-50 transition">Login</a>
+                        <a href="signup.html" class="bg-orange-600 text-white px-5 py-2.5 rounded-lg font-bold hover:bg-orange-700 transition shadow-md">Sign Up</a>
+                    </div>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 hover:text-orange-600 focus:outline-none p-2 transition">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+                            <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-xl absolute w-full left-0 z-40">
+            <div class="px-4 pt-4 pb-6 space-y-2">
+                <a href="index.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-600 hover:text-orange-600 hover:bg-orange-50">Home</a>
+                <a href="menu.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-600 hover:text-orange-600 hover:bg-orange-50">Menu</a>
+                <a href="reservation.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-900 hover:text-orange-600 hover:bg-orange-50">Reservation</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-slate-100 py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex text-slate-500 text-sm font-bold uppercase tracking-wider" aria-label="Breadcrumb">
+                <ol class="inline-flex items-center space-x-2">
+                    <li><a href="index.html" class="hover:text-orange-600 transition">Home</a></li>
+                    <li><span class="text-slate-400">/</span></li>
+                    <li class="text-slate-900">Table Reservation</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <main class="flex-grow">
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+            <div class="flex flex-col lg:flex-row gap-16 items-start">
+                
+                <div class="w-full lg:w-5/12 lg:sticky lg:top-32">
+                    <h1 class="text-5xl lg:text-6xl font-black text-slate-900 mb-6 tracking-tighter leading-tight">Book Your <br><span class="text-orange-600">Experience</span></h1>
+                    <p class="text-lg text-slate-600 font-medium mb-8 leading-relaxed">
+                        Reserve your table today and immerse yourself in a culinary journey like no other.
+                    </p>
+                    <div class="rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
+                        <img src="https://ingostastyfood.com/wp-content/uploads/2025/04/WRJ4169_webres.jpg" alt="Restaurant Atmosphere" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-7/12">
+                    <div class="bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-slate-100">
+                        <h2 class="text-3xl font-black text-slate-900 mb-8 border-b-2 border-orange-600 pb-4 inline-block">Reservation Details</h2>
+                        
+                        <form id="reservation-form" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Full Name *</label>
+                                    <input type="text" id="name" required placeholder="John Doe" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-bold focus:outline-none focus:ring-2 focus:ring-orange-600 transition">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Phone Number *</label>
+                                    <input type="tel" id="phone" required placeholder="+880 123 456 789" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-bold focus:outline-none focus:ring-2 focus:ring-orange-600 transition">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Email Address *</label>
+                                <input type="email" id="email" required placeholder="john@example.com" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-bold focus:outline-none focus:ring-2 focus:ring-orange-600 transition">
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div>
+                                    <label for="guests" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Guests *</label>
+                                    <select id="guests" required class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-bold focus:outline-none focus:ring-2 focus:ring-orange-600 transition cursor-pointer">
+                                        <option value="" disabled selected>Select</option>
+                                        <option value="1 Person">1 Person</option>
+                                        <option value="2 People">2 People</option>
+                                        <option value="3 People">3 People</option>
+                                        <option value="4 People">4 People</option>
+                                        <option value="5+ People">5+ People</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="date" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Date *</label>
+                                    <input type="date" id="date" required class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-bold focus:outline-none focus:ring-2 focus:ring-orange-600 transition cursor-pointer">
+                                </div>
+                                <div>
+                                    <label for="time" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Time *</label>
+                                    <input type="time" id="time" required class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-bold focus:outline-none focus:ring-2 focus:ring-orange-600 transition cursor-pointer">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="request" class="block text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Special Requests</label>
+                                <textarea id="request" rows="4" placeholder="Allergies, anniversaries..." class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 font-medium focus:outline-none focus:ring-2 focus:ring-orange-600 transition resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-slate-900 text-white text-xl font-black uppercase tracking-widest py-5 rounded-xl hover:bg-orange-600 transition duration-300 shadow-xl mt-4">
+                                Confirm Booking
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="confirmation-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-[100] flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-8 md:p-12 text-center" id="modal-content">
+            
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg class="w-10 h-10 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            
+            <h2 class="text-3xl font-black text-slate-900 mb-2">Reservation Confirmed!</h2>
+            <p class="text-slate-500 font-medium mb-6">Thank you, <span id="summary-name" class="font-bold text-slate-900"></span>.</p>
+            
+            <div class="bg-slate-50 rounded-2xl p-6 mb-8 border border-slate-100 text-left">
+                <p class="mb-3 border-b border-slate-200 pb-2"><span class="font-bold text-slate-500 uppercase text-xs">Phone:</span> <span id="summary-phone" class="font-black text-slate-900 float-right"></span></p>
+                <p class="mb-3 border-b border-slate-200 pb-2"><span class="font-bold text-slate-500 uppercase text-xs">Guests:</span> <span id="summary-guests" class="font-black text-slate-900 float-right"></span></p>
+                <p class="mb-3 border-b border-slate-200 pb-2"><span class="font-bold text-slate-500 uppercase text-xs">Date:</span> <span id="summary-date" class="font-black text-orange-600 float-right"></span></p>
+                <p><span class="font-bold text-slate-500 uppercase text-xs">Time:</span> <span id="summary-time" class="font-black text-orange-600 float-right"></span></p>
+            </div>
+
+            <button id="close-modal" class="w-full bg-slate-900 text-white text-lg font-black uppercase tracking-widest py-4 rounded-xl hover:bg-orange-600 transition duration-300">
+                Close
+            </button>
+        </div>
+    </div>
+
+
+<section class="py-20 lg:py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-4xl lg:text-5xl font-black text-slate-900 mb-6 tracking-tighter">The Journey of DESI DESH.</h2>
+                        <div class="w-20 h-1.5 bg-orange-600 rounded mb-8"></div>
+                        <p class="text-lg text-slate-600 font-medium mb-6 leading-relaxed">
+                            What started as a small, family-run kitchen has blossomed into a premier dining destination. We believed then, as we do now, that food is more than just sustenance—it is an art form that brings people together.
+                        </p>
+                        <p class="text-lg text-slate-600 font-medium mb-8 leading-relaxed">
+                            Every ingredient is sourced with care, every recipe tested to perfection, and every guest treated like family. Our commitment is to provide an atmosphere where every bite tells a story.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-8 border-t border-slate-200 pt-8 mt-8 mb-8">
+                            <div>
+                                <h4 class="text-4xl font-black text-orange-600 mb-2">25+</h4>
+                                <p class="text-slate-500 font-bold uppercase tracking-wider text-sm">Years of Service</p>
+                            </div>
+                            <div>
+                                <h4 class="text-4xl font-black text-orange-600 mb-2">10k+</h4>
+                                <p class="text-slate-500 font-bold uppercase tracking-wider text-sm">Happy Guests</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900 p-6 rounded-2xl shadow-xl inline-block border border-slate-800 w-full sm:w-auto text-center sm:text-left">
+                            <p class="text-slate-400 text-xs font-bold uppercase tracking-widest mb-2 flex items-center justify-center sm:justify-start gap-2">
+                                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                                Current Local Time
+                            </p>
+                            <div id="live-datetime" class="text-xl md:text-2xl font-black text-orange-500 tracking-tight leading-snug">
+                                Loading time...
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="w-full lg:w-1/2">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] md:aspect-[3/2] lg:aspect-[4/5] group border border-slate-100">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="Chef preparing meal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 border-[12px] border-white/10 rounded-3xl z-10 pointer-events-none"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <script>
+        
+    </script>
+
+
+
+    <footer class="bg-slate-900 text-slate-400 pt-20 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-5 tracking-tighter">DESI DESH<span class="text-orange-600">.</span></h2>
+                    <p class="mb-7 text-slate-400 text-lg">Providing unforgettable culinary experiences with passion and dedication to quality food since 2026.</p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-lg">Quick Links</h4>
+                    <ul class="space-y-3 text-lg">
+                        <li><a href="index.html" class="hover:text-orange-500 transition">Home</a></li>
+                        <li><a href="menu.html" class="hover:text-orange-500 transition">Menu</a></li>
+                        <li><a href="reservation.html" class="hover:text-orange-500 transition">Reservation</a></li>
+                        <li><a href="about.html" class="hover:text-orange-500 transition">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-lg">Services</h4>
+                    <ul class="space-y-3 text-lg">
+                        <li><a href="#" class="hover:text-orange-500 transition">Private Dining</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Catering</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Events & Parties</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-lg">Contact Info</h4>
+                    <ul class="space-y-5 text-lg">
+                        <li><span>📍 Shibbari Khulna Bangladesh</span></li>
+                        <li><span>📞 +8801623363623</span></li>
+                        <li><span>📧 contact@bistro.com</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-10 text-center md:flex md:justify-between md:text-left text-lg">
+                <p>&copy; 2026 Desi Dish Bangla Food. All rights reserved.</p>
+                <div class="mt-5 md:mt-0 space-x-6">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // 1. Mobile Menu Logic
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                    menuIcon.classList.toggle('hidden');
+                    closeIcon.classList.toggle('hidden');
+                });
+            }
+
+            // 2. Prevent past dates in reservation
+            const dateInput = document.getElementById('date');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.setAttribute('min', today);
+            }
+
+            // 3. Reservation Form & Modal Logic
+            const form = document.getElementById('reservation-form');
+            const modal = document.getElementById('confirmation-modal');
+            const closeModalBtn = document.getElementById('close-modal');
+
+            if(form) {
+                form.addEventListener('submit', function(event) {
+                    event.preventDefault(); // Stop page reload
+
+                    // Get values
+                    const name = document.getElementById('name').value;
+                    const phone = document.getElementById('phone').value;
+                    const guests = document.getElementById('guests').value;
+                    const rawDate = document.getElementById('date').value;
+                    const rawTime = document.getElementById('time').value;
+
+                    // Format Date
+                    const dateObj = new Date(rawDate);
+                    const formattedDate = new Intl.DateTimeFormat('en-US', { 
+                        weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' 
+                    }).format(dateObj);
+
+                    // Format Time
+                    let [hours, minutes] = rawTime.split(':');
+                    let parsedHours = parseInt(hours, 10);
+                    const ampm = parsedHours >= 12 ? 'PM' : 'AM';
+                    parsedHours = parsedHours % 12 || 12; 
+                    const formattedTime = `${parsedHours}:${minutes} ${ampm}`;
+
+                    // Inject data into modal
+                    document.getElementById('summary-name').innerText = name;
+                    document.getElementById('summary-phone').innerText = phone;
+                    document.getElementById('summary-guests').innerText = guests;
+                    document.getElementById('summary-date').innerText = formattedDate;
+                    document.getElementById('summary-time').innerText = formattedTime;
+
+                    // Show modal
+                    modal.classList.remove('hidden');
+                });
+            }
+
+            // Close modal
+            if(closeModalBtn) {
+                closeModalBtn.addEventListener('click', function() {
+                    modal.classList.add('hidden');
+                    if(form) form.reset(); // clear form inputs
+                });
+            }
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Premium Dining</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <div class="bg-slate-900 text-slate-300 text-xs md:text-sm py-2">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-2 sm:gap-0">
+            <div class="flex space-x-6 justify-center font-medium">
+                <span>contact@bistropremium.com</span>
+                <span> +8801623363623</span>
+            </div>
+            <div class="flex space-x-4 justify-center font-medium">
+                <a href="reservation.html" class="hover:text-orange-500 transition">Reservation</a>
+                <span class="text-slate-600">|</span>
+                <a href="login.html" class="hover:text-orange-500 transition">Login</a>
+                <span class="text-slate-600">|</span>
+                <a href="signup.html" class="hover:text-orange-500 transition">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <h1 class="text-3xl font-black text-orange-600 tracking-tighter">DESI DESH Bangla Food<span class="text-slate-900">.</span></h1>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Home</a>
+                    <a href="menu.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Menu</a>
+                    <a href="reservation.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Reservation</a>
+                    <a href="about.html" class="text-orange-600 font-bold transition">About Us</a>
+                    <a href="contact.html" class="text-slate-600 hover:text-orange-600 font-bold transition">Contact</a>
+                    <div class="ml-4 flex space-x-3">
+                        <a href="login.html" class="border-2 border-orange-600 text-orange-600 px-5 py-2.5 rounded-lg font-bold hover:bg-orange-50 transition">Login</a>
+                        <a href="signup.html" class="bg-slate-900 text-white px-5 py-2.5 rounded-lg font-bold hover:bg-orange-600 transition shadow-md">Sign Up</a>
+                    </div>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 hover:text-orange-600 focus:outline-none p-2 transition">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+                            <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-xl absolute w-full left-0 z-40">
+            <div class="px-4 pt-4 pb-6 space-y-2">
+                <a href="index.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-600 hover:text-orange-600 hover:bg-orange-50">Home</a>
+                <a href="menu.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-600 hover:text-orange-600 hover:bg-orange-50">Menu</a>
+                <a href="reservation.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-600 hover:text-orange-600 hover:bg-orange-50">Reservation</a>
+                <a href="about.html" class="block px-3 py-3 rounded-lg text-lg font-bold text-slate-900 hover:text-orange-600 hover:bg-orange-50">About Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-slate-100 py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex text-slate-500 text-sm font-bold uppercase tracking-wider" aria-label="Breadcrumb">
+                <ol class="inline-flex items-center space-x-2">
+                    <li><a href="index.html" class="hover:text-orange-600 transition">Home</a></li>
+                    <li><span class="text-slate-400">/</span></li>
+                    <li class="text-slate-900">Our Story</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <main class="flex-grow">
+        
+        <section class="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920&q=80" alt="Restaurant Interior" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-slate-900/70"></div>
+            <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+                <span class="text-orange-500 font-bold tracking-[0.3em] uppercase text-sm md:text-base mb-4 block">Established 1998</span>
+                <h1 class="text-5xl md:text-7xl font-black text-white mb-6 tracking-tighter leading-tight drop-shadow-lg">A Passion for <br>Culinary Excellence.</h1>
+            </div>
+        </section>
+
+        <section class="py-20 lg:py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-4xl lg:text-5xl font-black text-slate-900 mb-6 tracking-tighter">The Journey of Bistro.</h2>
+                        <div class="w-20 h-1.5 bg-orange-600 rounded mb-8"></div>
+                        <p class="text-lg text-slate-600 font-medium mb-6 leading-relaxed">
+                            What started as a small, family-run kitchen over two decades ago has blossomed into a premier dining destination. We believed then, as we do now, that food is more than just sustenance—it is an art form that brings people together.
+                        </p>
+                        <p class="text-lg text-slate-600 font-medium mb-8 leading-relaxed">
+                            Every ingredient is sourced with care, every recipe tested to perfection, and every guest treated like family. Our commitment is to provide an atmosphere where every bite tells a story and every evening becomes a cherished memory.
+                        </p>
+                        <div class="grid grid-cols-2 gap-8 border-t border-slate-200 pt-8 mt-8">
+                            <div>
+                                <h4 class="text-4xl font-black text-orange-600 mb-2">25+</h4>
+                                <p class="text-slate-500 font-bold uppercase tracking-wider text-sm">Years of Service</p>
+                            </div>
+                            <div>
+                                <h4 class="text-4xl font-black text-orange-600 mb-2">10k+</h4>
+                                <p class="text-slate-500 font-bold uppercase tracking-wider text-sm">Happy Guests</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full lg:w-1/2">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] md:aspect-[3/2] lg:aspect-[4/5] group border border-slate-100">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="Chef preparing meal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 border-[12px] border-white/10 rounded-3xl z-10 pointer-events-none"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 lg:py-32 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl lg:text-5xl font-black text-slate-900 mb-4 tracking-tighter">Our Core Philosophy</h2>
+                <div class="w-20 h-1.5 bg-orange-600 mx-auto rounded mb-16"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    
+                    <div class="bg-white p-10 rounded-3xl shadow-lg border border-slate-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-black text-slate-900 mb-4">Locally Sourced</h3>
+                        <p class="text-slate-600 font-medium leading-relaxed">We partner with local farmers and artisans to ensure every dish features the freshest, most sustainable organic ingredients available.</p>
+                    </div>
+
+                    <div class="bg-white p-10 rounded-3xl shadow-lg border border-slate-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-16 h-16 bg-slate-100 text-slate-900 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-black text-slate-900 mb-4">Culinary Mastery</h3>
+                        <p class="text-slate-600 font-medium leading-relaxed">Our kitchen is a workshop of innovation. We respect classic techniques while constantly exploring new flavor profiles and presentations.</p>
+                    </div>
+
+                    <div class="bg-white p-10 rounded-3xl shadow-lg border border-slate-100 hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.514"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-black text-slate-900 mb-4">Impeccable Service</h3>
+                        <p class="text-slate-600 font-medium leading-relaxed">Dining is an experience. Our staff is dedicated to anticipating your needs and delivering flawless, warm, and welcoming hospitality.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 lg:py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row-reverse gap-16 items-center">
+                    
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-4xl lg:text-5xl font-black text-slate-900 mb-2 tracking-tighter">Meet The Mastermind.</h2>
+                        <h3 class="text-2xl font-black text-orange-600 mb-6">Executive Chef Marcus Laurent</h3>
+                        <p class="text-lg text-slate-600 font-medium mb-6 leading-relaxed">
+                            With over 15 years of experience in Michelin-starred kitchens across Paris and New York, Chef Marcus brings a world-class standard to every plate served at Bistro.
+                        </p>
+                        <p class="text-lg text-slate-600 font-medium mb-8 leading-relaxed">
+                            His philosophy is simple: let the ingredients speak for themselves. By stripping away unnecessary complexity, he highlights the pure, natural flavors of premium meats and organic produce, resulting in dishes that are both elegant and profoundly satisfying.
+                        </p>
+                        <img src="https://thumbs.dreamstime.com/b/female-chef-presenting-food-14985514.jpg" alt="Award" class="h-8 opacity-70 filter grayscale hover:grayscale-0 transition duration-300">
+                    </div>
+
+                    <div class="w-full lg:w-1/2">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-square group border border-slate-100">
+                            <img src="https://thumbs.dreamstime.com/b/female-chef-presenting-food-14985514.jpg" alt="Executive Chef" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    
+
+
+    <section class="py-20 lg:py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-4xl lg:text-5xl font-black text-slate-900 mb-6 tracking-tighter">The Journey of DESI DESH.</h2>
+                        <div class="w-20 h-1.5 bg-orange-600 rounded mb-8"></div>
+                        <p class="text-lg text-slate-600 font-medium mb-6 leading-relaxed">
+                            What started as a small, family-run kitchen has blossomed into a premier dining destination. We believed then, as we do now, that food is more than just sustenance—it is an art form that brings people together.
+                        </p>
+                        <p class="text-lg text-slate-600 font-medium mb-8 leading-relaxed">
+                            Every ingredient is sourced with care, every recipe tested to perfection, and every guest treated like family. Our commitment is to provide an atmosphere where every bite tells a story.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-8 border-t border-slate-200 pt-8 mt-8 mb-8">
+                            <div>
+                                <h4 class="text-4xl font-black text-orange-600 mb-2">25+</h4>
+                                <p class="text-slate-500 font-bold uppercase tracking-wider text-sm">Years of Service</p>
+                            </div>
+                            <div>
+                                <h4 class="text-4xl font-black text-orange-600 mb-2">10k+</h4>
+                                <p class="text-slate-500 font-bold uppercase tracking-wider text-sm">Happy Guests</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900 p-6 rounded-2xl shadow-xl inline-block border border-slate-800 w-full sm:w-auto text-center sm:text-left">
+                            <p class="text-slate-400 text-xs font-bold uppercase tracking-widest mb-2 flex items-center justify-center sm:justify-start gap-2">
+                                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                                Current Local Time
+                            </p>
+                            <div id="live-datetime" class="text-xl md:text-2xl font-black text-orange-500 tracking-tight leading-snug">
+                                Loading time...
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="w-full lg:w-1/2">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] md:aspect-[3/2] lg:aspect-[4/5] group border border-slate-100">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="Chef preparing meal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 border-[12px] border-white/10 rounded-3xl z-10 pointer-events-none"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // Function to update the date and time
+            function updateLiveDateTime() {
+                const now = new Date();
+                
+                // Format the Date (e.g., Sunday, June 21, 2026)
+                const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+                const formattedDate = new Intl.DateTimeFormat('en-US', dateOptions).format(now);
+                
+                // Format the Time with seconds and AM/PM (e.g., 02:47:59 PM)
+                const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+                const formattedTime = new Intl.DateTimeFormat('en-US', timeOptions).format(now);
+                
+                // Find the HTML element and inject the time
+                const displayElement = document.getElementById('live-datetime');
+                if (displayElement) {
+                    displayElement.innerHTML = `${formattedDate} <br> <span class="text-white">${formattedTime}</span>`;
+                }
+            }
+            
+            // Run it immediately once so there is no delay
+            updateLiveDateTime();
+            
+            // Update the time every 1000 milliseconds (1 second)
+            setInterval(updateLiveDateTime, 1000);
+            
+            // -------------------------------------------------
+            // Existing Mobile Menu Logic for About Page
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            if(btn) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                    menuIcon.classList.toggle('hidden');
+                    closeIcon.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+
+
+<footer class="bg-gray-900 text-gray-400 pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-5 tracking-tighter">DESI DESH Bangla Food<span class="text-orange-600">.</span></h2>
+                    <p class="mb-7 text-gray-400 text-lg">Providing unforgettable culinary experiences with passion and dedication to quality food since 2026.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-11 h-11 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 hover:text-white transition">FB</a>
+                        <a href="#" class="w-11 h-11 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 hover:text-white transition">IG</a>
+                        <a href="#" class="w-11 h-11 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 hover:text-white transition">TW</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-lg">Quick Links</h4>
+                    <ul class="space-y-3 text-lg">
+                        <li><a href="index.html" class="hover:text-orange-500 transition">Home</a></li>
+                        <li><a href="menu.html" class="hover:text-orange-500 transition">Menu</a></li>
+                        <li><a href="reservation.html" class="hover:text-orange-500 transition">Reservation</a></li>
+                        <li><a href="about.html" class="hover:text-orange-500 transition">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-lg">Services</h4>
+                    <ul class="space-y-3 text-lg">
+                        <li><a href="#" class="hover:text-orange-500 transition">Private Dining</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Catering</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Events & Parties</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Gift Cards</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-lg">Contact Info</h4>
+                    <ul class="space-y-5 text-lg">
+                        <li class="flex items-start">
+                            <span class="mr-3 text-orange-600"></span>
+                            <span>Shibbari Khulna Bangladesh</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-3 text-orange-600"></span>
+                            <span>+881623363623</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-3 text-orange-600"></span>
+                            <span>contact@bistro.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-10 text-center md:flex md:justify-between md:text-left text-lg">
+                <p>&copy; 2026 Desi Dish Bangla Food. All rights reserved. Professional design by me.</p>
+                <div class="mt-5 md:mt-0 space-x-6">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    
+    
+</body>
+</html>
